@@ -1,0 +1,23 @@
+# Raw and processed data (too large and not redistributable)
+workspace/00_raw_data/
+workspace/01_processed_data/
+*.rds
+*.RData
+*.xlsx
+*.csv
+
+# Large model objects
+*.model
+*.xgb
+
+# R and RStudio temporary files
+.Rhistory
+.Rapp.history
+.Rproj.user/
+.Ruserdata
+
+# macOS and Windows system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
